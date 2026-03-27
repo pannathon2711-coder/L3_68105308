@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>As3_68105308_L003_Phetthong</title>
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: normal;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            display: flex;
+            gap: 40px;
+        }
+
+        
+        .spiner {
+            background-color: orangered; 
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            border: 25px solid white; 
+            border-top: 20px solid indigo;
+            
+            
+            animation: ani 2.5s linear infinite;
+        }
+
+       
+        .circle-2 {
+            background-color: #f0f94b; 
+            border-top: 20px solid #045c06; /* แก้ไขจุดที่พิมพ์ผิดตรงนี้ครับ */
+        }
+
+        /* Keyframes สำหรับการหมุน */
+        @keyframes ani {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>68105308 ปัณณธร เพชรทอง</h1>
+    
+    <h2>เลขที่: 000 กลุ่มเรียน: L003</h2>
+
+    <div class="container">
+        <div class="spiner"></div>
+        <div class="spiner circle-2"></div>
+    </div>
+
+</body>
+</html>
